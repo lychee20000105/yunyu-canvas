@@ -1,0 +1,45 @@
+{
+  "name": "yunyu-canvas",
+  "version": "0.20.0",
+  "description": "云屿创作工作台 · 本地 AI 视频创作画布",
+  "main": "main.cjs",
+  "author": "Yunyu Studio",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "45.5.0",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.yunyu.canvas",
+    "productName": "云屿创作工作台",
+    "copyright": "MIT · based on Infinite Canvas",
+    "directories": {
+      "output": "../release",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.cjs",
+      "package.json",
+      "build/icon.ico"
+    ],
+    "extraResources": [
+      {
+        "from": "../web/dist",
+        "to": "web-dist"
+      }
+    ],
+    "asar": true,
+    "compression": "normal",
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "dir",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    }
+  }
+}
