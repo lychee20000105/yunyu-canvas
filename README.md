@@ -46,7 +46,7 @@ cd web; pnpm build
 cd ..\desktop
 $env:ELECTRON_MIRROR="https://npmmirror.com/mirrors/electron/"
 npm install
-npx electron-builder --win --dir
+& 'C:\Program Files\nodejs\node.exe' node_modules\electron-builder\cli.js --win --dir
 ```
 
 产物在 `release/win-unpacked/云屿创作工作台.exe`。
