@@ -1,0 +1,22 @@
+{
+  "inputs": 4579,
+  "js": 673583,
+  "css": 49459,
+  "total": 8097955,
+  "sha256": {
+    "offline.tsx": "ca19cda3738af6caa513868bcc9e2b7b635f69b5e110cd394cd6b8f37b2afecf",
+    "offline.css": "75c2736b412caabfbc50293aacf0cdd8c27a6e38540e4b59714bcb165c32f567",
+    "local.ts": "1ceae2250e588e6bff4fe9c638d107bd2d84ef43d74e58dd53caedb39fc61a9b",
+    "host-view/board.ts": "fa627659505ecd4ea9cada97a448bd3f033f449871515e3c39fdb37d6c012673",
+    "host-view/types.ts": "265ed9527c9a2564b9068154676d1707bd49f5c9bc03359a2505dc3b2814085f",
+    "host-view/CanvasView.tsx": "23c8af6df9e28a88dd9bc8b3497de62aff4884990b2d7b9aa8e714e8d76bfd80",
+    "host-view/Panels.tsx": "526233613d598387cc797022c1334593d98adade9df6aec759a0b68810d65cda",
+    "host-view/Stage.tsx": "1f7685e3fdaa6cd31650fd391c4694fe4f2f9a9f2512082752671cf53ade9e1b",
+    "host-view/creative.css": "f8ff1adae8cb14e9a579a38fbafd339cdf266b4f2fb5b17a730e8b5c78e4c8a5",
+    "rain.png": "c9f8336be55044e3b47c0dd66134cc3a70aba4fabc9918934e39b23ef66dc641",
+    "storyboard.png": "32269d60eda5b7be783809ec64bf292b569c5657ee4c01c3faf10cf30a541950",
+    "package-lock.json": "3a7c1dd7ec3db6d52750f2c5e838492196b00d8cc08dd3ba63407295840faef2",
+    "THIRD-PARTY-NOTICES.txt": "223a1324c58a9523851e35626f05c6d059500688e048359cb6b4055d8af47f40",
+    "board.html": "e7f8eaf72decc3243a226d5230a6e8f9183e58719711eb5933535491c8f8e38d"
+  }
+}

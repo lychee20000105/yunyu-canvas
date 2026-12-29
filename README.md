@@ -1,8 +1,12 @@
-# 云屿创作工作台
+# 云屿画布 · 创作工作台
 
 本地 AI 图片 / 视频创作画布。节点连线、无限画布、浏览器本地存储，模型走你自己的第三方 API。
 
 > 本项目基于 [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas)（MIT）二次开发，保留上游版权与许可。
+
+## 灵感画布示例
+
+[从开场文案到分镜预览](examples/README.md) · 下载后可以直接打开离线画布，也可以用源码重建两个独立示例。
 
 ## 特性
 
